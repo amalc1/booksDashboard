@@ -1,0 +1,20 @@
+@import "@fontsource/inter"; /* Defaults to weight 400 */
+
+@import "tailwindcss";
+
+@layer components { 
+  .scrollbar-custom {
+    scrollbar-width: thin;
+    scrollbar-color: #b2b2b3 #edf2f7; /* thumb and track for Firefox */
+  }
+  .scrollbar-custom::-webkit-scrollbar {
+    width: 10px;
+  }
+  .scrollbar-custom::-webkit-scrollbar-track {
+    background: #edf2f7;
+  }
+  .scrollbar-custom::-webkit-scrollbar-thumb {
+    background-color: #cbd5e0;
+    border-radius: 10px;
+  }
+}
