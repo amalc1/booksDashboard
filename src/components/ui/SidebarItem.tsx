@@ -55,7 +55,7 @@ export const SidebarItem: React.FC<SidebarItemProps> = ({
   return (
     <Link
       to={item.path || "#"}
-      className={`my-1 flex items-center px-4 py-1.5 rounded  transition ${
+      className={`my-1.5 flex items-center px-4 py-1.5 rounded  transition ${
         isActive
           ? "bg-[#408dfb] font-semibold text-white"
           : "text-black/85 hover:bg-gray-200/55"

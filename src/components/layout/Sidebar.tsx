@@ -8,7 +8,7 @@ const Sidebar: React.FC = () => {
 
   return (
     <div
-      className={`bg-[#f7f7fe] text-black transition-all duration-300 ${
+      className={`bg-[#f7f7fe] text-black transition-all duration-300 ${  
         collapsed ? "w-[71px]" : "w-[200px]"
       } flex flex-col overflow-y-scroll h-full scrollbar-custom`}
     >

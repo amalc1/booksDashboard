@@ -56,3 +56,20 @@ export const sidebarConfig: SidebarItemConfig[] = [
     ],
   },
 ];
+
+export const welcomeBarProps = {
+  userName: "John Doe",
+  helplineNumber: "18003093036",
+  operatingHours: "Mon - Fri • 9:00 AM - 7:00 PM • Toll Free",
+  languages: [
+    "English",
+    "हिन्दी",
+    "தமிழ்",
+    "తెలుగు",
+    "ಕನ್ನಡ",
+    "മലയാളം",
+    "বাংলা",
+    "मराठी",
+  ],
+  companyName: "xyz company",
+};

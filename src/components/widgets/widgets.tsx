@@ -18,7 +18,7 @@ const iconsConfig = [
 
 export default function Widgets() {
   return (
-    <div className="flex flex-col items-center justify-center space-y-3 pt-4">
+    <div className="flex flex-col items-center justify-center space-y-4 pt-4">
       {iconsConfig.map(({ id, icon: Icon, color }) => (
         <Icon key={id} className={`${color} cursor-pointer w-5 h-5`} />
       ))}
