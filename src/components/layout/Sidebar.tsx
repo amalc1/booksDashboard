@@ -1,14 +1,19 @@
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import React, { useState } from "react";
 import { sidebarConfig } from "../../../config/constants";
+import { useResize } from "../../hooks/useResize";
 import { SidebarItem } from "../ui/SidebarItem";
 
 const Sidebar: React.FC = () => {
   const [collapsed, setCollapsed] = useState(false);
-
+  const width = useResize({
+    breakpoint: 1024,
+    onBelowBreakpoint: () => setCollapsed(true),
+    onAboveBreakpoint: () => setCollapsed(false),
+  });
   return (
     <div
-      className={`bg-[#f7f7fe] text-black transition-all duration-300 ${  
+      className={`bg-[#f7f7fe] text-black transition-all duration-300 ${
         collapsed ? "w-[71px]" : "w-[200px]"
       } flex flex-col overflow-y-scroll h-full scrollbar-custom`}
     >
