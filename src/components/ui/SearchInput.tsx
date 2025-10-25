@@ -2,7 +2,7 @@ import React from "react";
 
 export const SearchInput: React.FC = () => {
   return (
-    <div className="bg-[#333850] rounded-lg flex items-center border border-[#5d617a] hover:border-[#408dfb] transition-all w-[250px] hover:w-[300px] duration-400">
+    <div className="bg-[#333850] rounded-lg flex items-center border border-[#5d617a] hover:border-[#408dfb] transition-all w-[250px] max-xl:w-[200px] hover:w-[300px] duration-400">
       <svg
         className="w-5 h-5 text-[#bfc0c8] mx-1"
         fill="none"
